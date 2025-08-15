@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+bin/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Go
+*.test
+*.out
+
+# FFmpeg artifacts
+ffmpeg-*
+
+# Ignore embedded platform ffmpeg binaries (these can be large)
+ffmpeg/windows/
+ffmpeg/linux/
